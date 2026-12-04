@@ -1,0 +1,12 @@
+id,name,altitude_km,inclination_deg,mass_kg,severity
+0,Mission Control,0,0,0,0
+1,Sat-Alpha,766,98.4,8200,10
+2,RB-Bravo,840,71.0,9000,9
+3,Frag-Charlie,790,74.0,900,6
+4,Frag-Delta,780,86.4,560,5
+5,Frag-Echo,850,98.8,750,8
+6,Sat-Foxtrot,850,99.0,1475,4
+7,RB-Golf,580,28.5,920,3
+8,RB-Hotel,630,7.0,1760,7
+9,Sat-India,3800,34.2,2,2
+10,Sat-Juliet,5000,44.8,77,1

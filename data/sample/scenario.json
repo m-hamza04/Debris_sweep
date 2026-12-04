@@ -1,0 +1,4 @@
+{
+  "description": "Worked example: corridors restricted after the first MST is built (D8). Edges 4 and 3 are tree edges, edge 12 is not.",
+  "extra_restricted_edges": [4, 3, 12]
+}

@@ -1,0 +1,9 @@
+[project]
+name = "debrissweep"
+version = "0.1.0"
+description = "Space-debris removal planner: Kruskal MST + multiple-knapsack DP (DAA CEP)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
